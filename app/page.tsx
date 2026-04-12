@@ -8,6 +8,7 @@ const MetaBlueTick = () => (
   </svg>
 );
 
+
 export default function Home() {
   const [postText, setPostText] = useState("");
   const [activeTab, setActiveTab] = useState("For you");
